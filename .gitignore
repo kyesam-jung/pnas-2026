@@ -1,0 +1,22 @@
+# Large data and generated datapack / intermediate .mat files
+datapack/*.mat
+data/
+
+# External cloned repositories and downloaded data in dependent/
+dependent/BrainEigenmodes/
+dependent/BrainSpace/
+dependent/our_connectome_eigenmodes.txt
+
+# Generated figure outputs
+figure/*.pdf
+figure/*.png
+figure/*.svg
+figure/*.eps
+figure/*.fig
+figure/output/
+
+# MATLAB / macOS artifacts
+*.asv
+*.m~
+*.mex*
+.DS_Store
